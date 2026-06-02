@@ -100,7 +100,7 @@ class Animal{
 class mammal{
     public:
     virtual void eat(){
-        cout << "mamal is eatin \n";
+        cout << "mammal is eatin \n";
     }
 };
 
